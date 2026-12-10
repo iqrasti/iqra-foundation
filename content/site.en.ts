@@ -79,7 +79,7 @@ export const site = {
     phoneLabel: 'Phone',
     addressLabel: 'Address',
     toTop: 'Back to top',
-    credit: { label: 'Made by Nidus', href: 'https://www.nidus.no' },
+    credit: { label: 'Made by Ilyas Solutions', href: 'https://www.ilyassolutions.no' },
   },
   contact: {
     name: klient.contact.name,

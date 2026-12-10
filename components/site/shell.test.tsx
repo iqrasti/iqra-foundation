@@ -112,8 +112,8 @@ describe('the footer', () => {
     expect(within(legal).getAllByRole('link').map((l) => [l.textContent, l.getAttribute('href')])).toEqual(site.legal.map((l) => [l.label, l.href]));
   });
 
-  test('the credit links to Nidus', () => {
+  test('the credit links to Ilyas Solutions', () => {
     render(<Footer />);
-    expect(screen.getByRole('link', { name: site.footer.credit.label }).getAttribute('href')).toBe('https://www.nidus.no');
+    expect(screen.getByRole('link', { name: site.footer.credit.label }).getAttribute('href')).toBe('https://www.ilyassolutions.no');
   });
 });
