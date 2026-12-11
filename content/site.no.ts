@@ -101,7 +101,7 @@ export const site = {
     /** The front page's foot: back to the top. */
     toTop: 'Til toppen',
     /** The web agency's credit (2026-11-25). */
-    credit: { label: 'Laget av Nidus', href: 'https://www.nidus.no' },
+    credit: { label: 'Laget av Ilyas Solutions', href: 'https://www.ilyassolutions.no' },
   },
   /**
    * The foundation's contact details, as the client's document gives them (D8, 2026-11-18).
